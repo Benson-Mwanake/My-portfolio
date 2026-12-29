@@ -1,24 +1,36 @@
 import CustomCursor from "./components/CustomCursor";
+import Navigation from "./components/Navigation";
 import Hero from "./components/Hero";
 import Projects from "./components/Projects";
 import About from "./components/About";
 import Experience from "./components/Experience";
+import Education from "./components/Education";
 import Skills from "./components/Skills";
 import Contact from "./components/Contact";
 
 function App() {
   return (
-    <main className="bg-background">
+    <main id="main-content" className="bg-background">
+      <a
+        href="#main-content"
+        className="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[10000] focus:bg-primary focus:px-4 focus:py-3 focus:text-background"
+      >
+        Skip to content
+      </a>
       <CustomCursor />
+      <Navigation />
       <Hero />
       <About />
       <Experience />
       <Projects />
+      <Education />
       <Skills />
       <Contact />
-      {/* Add About, Skills, Contact here following the same pattern */}
-      <footer className="p-12 text-center border-t border-border opacity-30 text-sm">
-        &copy; 2026 BENSON MWANAKE. ALL RIGHTS RESERVED.
+      <footer className="border-t border-border px-6 py-10 text-center text-sm text-muted-foreground">
+        <p>&copy; {new Date().getFullYear()} Benson Mwanake. All rights reserved.</p>
+        <a className="mt-3 inline-block hover:text-primary focus-visible:outline focus-visible:outline-primary" href="#home">
+          Back to top ↑
+        </a>
       </footer>
     </main>
   );
