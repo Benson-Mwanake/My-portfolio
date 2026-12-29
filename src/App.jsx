@@ -11,9 +11,9 @@ import Contact from "./components/Contact";
 
 function App() {
   return (
-    <main id="main-content" className="bg-background">
+    <main className="bg-background">
       <a
-        href="#main-content"
+        href="#page-content"
         className="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[10000] focus:bg-primary focus:px-4 focus:py-3 focus:text-background"
       >
         Skip to content
@@ -21,13 +21,15 @@ function App() {
       <Analytics />
       <CustomCursor />
       <Navigation />
-      <Hero />
-      <About />
-      <Experience />
-      <Projects />
-      <Education />
-      <Skills />
-      <Contact />
+      <div id="page-content">
+        <Hero />
+        <About />
+        <Experience />
+        <Projects />
+        <Education />
+        <Skills />
+        <Contact />
+      </div>
       <footer className="border-t border-border px-6 py-10 text-center text-sm text-muted-foreground">
         <p>&copy; {new Date().getFullYear()} Benson Mwanake. All rights reserved.</p>
         <a className="mt-3 inline-block hover:text-primary focus-visible:outline focus-visible:outline-primary" href="#home">
