@@ -112,7 +112,7 @@ const Skills = () => {
       id="skills"
       className="min-h-screen py-32 relative bg-background text-foreground"
     >
-      <div className="max-w-5xl mx-auto px-6 mb-16">
+      <div className="max-w-7xl mx-auto px-6 mb-16">
         <motion.h2
           className="text-6xl md:text-8xl font-display font-black tracking-tight"
           initial={{ opacity: 0, y: 40 }}
