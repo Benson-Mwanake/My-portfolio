@@ -6,6 +6,7 @@ const skillCategories = [
     skills: [
       "React",
       "JavaScript (ES6+)",
+      "TypeScript",
       "HTML5",
       "CSS3",
       "Tailwind CSS",
@@ -13,31 +14,42 @@ const skillCategories = [
     ],
   },
   {
-    title: "State & Data",
+    title: "Backend Development",
+    skills: ["Node.js", "NestJS", "Python", "Flask"],
+  },
+  {
+    title: "APIs & Data",
     skills: [
-      "REST API Integration",
-      "React Context API",
-      "Async JavaScript",
-      "API Handling",
+      "REST API Development",
+      "API Integration",
+      "PostgreSQL",
+      "SQL",
+      "Drizzle ORM",
+      "JWT Authentication",
     ],
   },
   {
     title: "Testing & Quality",
-    skills: ["Jest", "React Testing Library", "Debugging", "Code Quality"],
+    skills: [
+      "Jest",
+      "React Testing Library",
+      "API Testing",
+      "End-to-End Testing",
+      "Debugging",
+    ],
   },
   {
     title: "Tools & Workflow",
-    skills: ["Git / GitHub", "VS Code", "Postman", "Netlify / Render", "npm"],
-  },
-  {
-    title: "Backend Fundamentals",
     skills: [
-      "Python",
-      "Flask",
-      "REST APIs",
-      "SQL / PostgreSQL",
-      "Authentication Basics",
-      "CRUD Architecture",
+      "Git",
+      "GitHub",
+      "Docker",
+      "Swagger / OpenAPI",
+      "Postman",
+      "VS Code",
+      "npm",
+      "Netlify",
+      "Render",
     ],
   },
 ];
@@ -49,7 +61,6 @@ const Skills = () => {
       className="min-h-screen py-32 px-6 relative bg-background text-foreground"
     >
       <div className="max-w-6xl mx-auto">
-        {/* Header */}
         <motion.h2
           className="text-6xl md:text-8xl font-black tracking-tight"
           initial={{ opacity: 0, y: 40 }}
@@ -67,11 +78,10 @@ const Skills = () => {
           viewport={{ once: true }}
           transition={{ delay: 0.2 }}
         >
-          A focused frontend engineering stack built through real projects,
-          performance-first thinking, and production experience.
+          Technologies and engineering practices I use across frontend
+          applications, backend services, API integrations, and testing.
         </motion.p>
 
-        {/* Grid */}
         <div className="grid md:grid-cols-2 gap-12">
           {skillCategories.map((cat, i) => (
             <motion.div
@@ -82,12 +92,9 @@ const Skills = () => {
               transition={{ delay: i * 0.12 }}
               className="group"
             >
-              {/* Category Title */}
               <h3 className="text-xl font-display font-bold mb-6 text-primary tracking-wide">
                 {cat.title}
               </h3>
-
-              {/* Skill Chips */}
               <div className="flex flex-wrap gap-3">
                 {cat.skills.map((skill, j) => (
                   <motion.span
@@ -100,15 +107,15 @@ const Skills = () => {
                       duration: 0.4,
                     }}
                     className="
-                      px-4 py-2 
-                      bg-secondary/60 
-                      border border-border 
-                      text-sm 
-                      rounded-full 
+                      px-4 py-2
+                      bg-secondary/60
+                      border border-border
+                      text-sm
+                      rounded-full
                       text-muted-foreground
-                      hover:text-foreground 
-                      hover:border-primary 
-                      hover:bg-primary/10 
+                      hover:text-foreground
+                      hover:border-primary
+                      hover:bg-primary/10
                       transition-all duration-300
                       backdrop-blur-sm
                     "
