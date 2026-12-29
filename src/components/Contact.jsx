@@ -1,9 +1,7 @@
 import { motion } from "framer-motion";
-import { useState,useEffect } from "react";
-import emailjs from "@emailjs/browser";
+import { useState, useEffect } from "react";
 import { Computer, Link, Mail, Phone } from "lucide-react";
 import { sendEmail } from "../services/emailService";
-
 
 const socials = [
   {
@@ -15,7 +13,7 @@ const socials = [
   {
     icon: Link,
     label: "LinkedIn",
-    href: "https://linkedin.com",
+    href: "https://www.linkedin.com/in/benson-mwanake/",
     handle: "benson-mwanake",
   },
   {
@@ -38,17 +36,12 @@ const Contact = () => {
     email: "",
     message: "",
   });
-
   const [loading, setLoading] = useState(false);
   const [success, setSuccess] = useState(false);
 
   useEffect(() => {
     if (!success) return;
-
-    const timer = setTimeout(() => {
-      setSuccess(false);
-    }, 5000); // 10 seconds
-
+    const timer = setTimeout(() => setSuccess(false), 5000);
     return () => clearTimeout(timer);
   }, [success]);
 
@@ -59,7 +52,6 @@ const Contact = () => {
     try {
       const res = await sendEmail(formState);
       console.log("SUCCESS:", res.status, res.text);
-
       setSuccess(true);
       setFormState({ name: "", email: "", message: "" });
     } catch (error) {
@@ -81,11 +73,11 @@ const Contact = () => {
         </motion.h2>
 
         <p className="text-gray-400 max-w-2xl mb-16 text-lg">
-          Got an idea? Let’s turn it into something real.
+          Have a project, product idea, or engineering opportunity in mind?
+          Let's talk.
         </p>
 
         <div className="grid md:grid-cols-2 gap-16">
-          {/* FORM */}
           <form onSubmit={handleSubmit} className="space-y-8">
             <input
               type="text"
@@ -97,7 +89,6 @@ const Contact = () => {
               className="w-full bg-zinc-900 border border-zinc-800 px-4 py-4 outline-none focus:border-primary"
               required
             />
-
             <input
               type="email"
               placeholder="Email"
@@ -108,7 +99,6 @@ const Contact = () => {
               className="w-full bg-zinc-900 border border-zinc-800 px-4 py-4 outline-none focus:border-primary"
               required
             />
-
             <textarea
               rows={5}
               placeholder="Message"
@@ -119,7 +109,6 @@ const Contact = () => {
               className="w-full bg-zinc-900 border border-zinc-800 px-4 py-4 outline-none resize-none focus:border-primary"
               required
             />
-
             <motion.button
               type="submit"
               disabled={loading}
@@ -129,25 +118,21 @@ const Contact = () => {
             >
               {loading ? "Sending..." : "Send Message"}
             </motion.button>
-
             {success && (
-              <p className="text-primary text-sm">
-                Message sent successfully.
-              </p>
+              <p className="text-primary text-sm">Message sent successfully.</p>
             )}
           </form>
 
-          {/* SOCIALS */}
           <div className="space-y-6">
             <p className="text-gray-500 uppercase tracking-widest text-sm">
               Direct Links
             </p>
-
-            {socials.map((social, index) => (
+            {socials.map((social) => (
               <motion.a
                 key={social.label}
                 href={social.href}
                 target="_blank"
+                rel="noopener noreferrer"
                 className="flex items-center gap-4 border-b border-zinc-800 py-4 hover:border-primary transition"
                 whileHover={{ x: 8 }}
               >
