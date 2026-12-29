@@ -33,7 +33,7 @@ const About = () => {
     <section id="about" className="min-h-screen py-32 px-6 relative">
       <div className="max-w-7xl mx-auto">
         <motion.h2
-          className="text-6xl md:text-8xl font-display font-black mb-6 tracking-tight"
+          className="text-6xl md:text-8xl font-display font-black mb-6 tracking-tight text-center"
           initial={{ opacity: 0, y: 50 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
@@ -44,7 +44,7 @@ const About = () => {
         </motion.h2>
 
         <motion.div
-          className="max-w-3xl mb-20 space-y-5 text-lg text-muted-foreground leading-relaxed"
+          className="max-w-3xl mx-auto mb-20 space-y-5 text-lg text-muted-foreground leading-relaxed text-center"
           initial={{ opacity: 0, y: 30 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
