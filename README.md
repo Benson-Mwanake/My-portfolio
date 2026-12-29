@@ -1,82 +1,69 @@
-# My Portfolio
+# Benson Mwanake — Developer Portfolio
 
-A modern developer portfolio showcasing my work as a Full-Stack Software Engineer with a focus on frontend development, UI engineering, and building production-ready web applications.
+Personal portfolio built with React and Vite, using a dark charcoal and burnt-orange visual identity.
 
----
-
-## Live Site
-
-[My Portfolio](https://bensons-portfolio.netlify.app/)
-
----
+**Live site:** https://bensons-portfolio.netlify.app/
 
 ## About
 
-I am a Full-Stack Software Engineering graduate specializing in frontend development using React, JavaScript, and modern UI frameworks. I focus on building clean, responsive, and performant user interfaces that solve real-world problems.
+I'm a software engineer focused on frontend development and building useful digital products. My core frontend tools include React, JavaScript, TypeScript, HTML, CSS, and Tailwind CSS. I also work with backend services, REST APIs, and relational databases using Node.js, NestJS, Python, and PostgreSQL.
 
-My current goal is to grow as a professional frontend engineer and contribute to impactful products while continuously improving my design and engineering skills.
+My project work includes healthcare applications and workflow-driven products. I'm currently pursuing a Diploma in Information Technology at KCA University.
 
----
+## Selected projects
 
-## Tech Stack
+- **MobiBridge** — an early-stage healthcare coordination platform. MVP development is underway, with workflows for inventory, requests, reservations, allocations, and delivery coordination.
+- **AfyaLink KE** — a healthcare application with patient, provider, and administrator experiences.
+- **GadgetReview** — a product-review application with CRUD workflows and authentication.
+- **GitHub Search App** — a search interface powered by the GitHub API.
+
+## Technology
 
 ### Frontend
+- React
+- JavaScript (ES6+)
+- TypeScript
+- HTML5 and CSS3
+- Tailwind CSS
+- Framer Motion
 
-* React
-* JavaScript (ES6+)
-* HTML5
-* CSS3
-* Tailwind CSS
-* Framer Motion
+### Backend and data
+- Node.js
+- NestJS
+- Python and Flask
+- REST API development and integration
+- PostgreSQL and SQL
+- Drizzle ORM
+- JWT authentication
 
-### Backend Knowledge
+### Testing and tools
+- Jest
+- React Testing Library
+- API and end-to-end testing
+- Git and GitHub
+- Docker
+- Swagger / OpenAPI
+- Postman
+- VS Code
 
-* Python
-* Flask
-* REST APIs
-* Sql
+## Run locally
 
-### Tools
-
-* Git
-* GitHub
-* VS Code
-* Figma
-
----
-
-
-## Setup Instructions
-
-Clone the repository:
-
-```
-git clone git@github.com:Benson-Mwanake/My-portfolio.git
-```
-
-Install dependencies:
-
-```
+```bash
+git clone https://github.com/Benson-Mwanake/My-portfolio.git
+cd My-portfolio
 npm install
-```
-
-Run the development server:
-
-```
 npm run dev
 ```
 
----
+Create a production build:
 
-## Future Improvements
-
-* Add blog section
-* Integrate backend contact form
-* Improve SEO optimization
-* Add CMS for dynamic project updates
-
----
+```bash
+npm run build
+```
 
 ## Contact
 
-Email: [bensonmwanake79@example.com](mailto:bensonmwanake79@example.com)
+- Portfolio: https://bensons-portfolio.netlify.app/
+- GitHub: https://github.com/Benson-Mwanake
+- LinkedIn: https://www.linkedin.com/in/benson-mwanake/
+- Email: bensonmwanake79@gmail.com
