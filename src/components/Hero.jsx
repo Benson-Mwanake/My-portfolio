@@ -21,7 +21,6 @@ const Hero = () => {
       id="home"
       className="min-h-screen flex items-center justify-center relative overflow-hidden bg-background text-white"
     >
-      {/* Background split */}
       <div className="absolute inset-0 grid grid-cols-2">
         <motion.div
           className="bg-secondary"
@@ -37,28 +36,22 @@ const Hero = () => {
         />
       </div>
 
-      {/* Content */}
       <motion.div
         className="relative z-10 max-w-4xl mx-auto px-6 text-center flex flex-col items-center"
         initial={{ opacity: 0 }}
         animate={{ opacity: 1 }}
         transition={{ delay: 1.2, duration: 0.8 }}
-        style={{
-          x: mouse.x,
-          y: mouse.y,
-        }}
+        style={{ x: mouse.x, y: mouse.y }}
       >
-        {/* Subtitle */}
         <motion.p
           className="text-primary text-sm md:text-base font-medium tracking-[0.3em] uppercase mb-4"
           initial={{ opacity: 0, y: 30 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ delay: 1.3, duration: 0.6 }}
         >
-          Frontend Software Engineer
+          Frontend-Focused Software Engineer
         </motion.p>
 
-        {/* Name */}
         <motion.h1
           className="text-7xl md:text-9xl font-display font-black mb-6 tracking-tight"
           initial={{ opacity: 0, y: 100 }}
@@ -73,18 +66,17 @@ const Hero = () => {
           <span className="text-primary">Mwanake</span>
         </motion.h1>
 
-        {/* Description */}
         <motion.p
           className="text-lg md:text-xl text-muted-foreground max-w-2xl font-light tracking-wide leading-relaxed"
           initial={{ opacity: 0, y: 50 }}
           animate={{ opacity: 1, y: 0 }}
-          transition={{ delay: 0.3 }}
+          transition={{ delay: 1.5, duration: 0.7 }}
         >
-          React-focused engineer building clean, performant, and scalable user
-          interfaces with strong attention to UX and real-world performance.
+          I build responsive, accessible interfaces and full-stack web
+          applications, with a focus on React, TypeScript, clean architecture,
+          and reliable user experiences.
         </motion.p>
 
-        {/* Buttons */}
         <motion.div
           className="mt-12 flex gap-6 justify-center"
           initial={{ opacity: 0, y: 40 }}
@@ -101,7 +93,6 @@ const Hero = () => {
           >
             View Work
           </a>
-
           <a
             href="#contact"
             className="px-8 py-4 border border-border text-foreground font-medium tracking-wide hover:bg-secondary transition-colors"
