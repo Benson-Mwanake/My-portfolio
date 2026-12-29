@@ -4,17 +4,9 @@ import { motion } from "framer-motion";
 const CustomCursor = () => {
   const [mousePosition, setMousePosition] = useState({ x: 0, y: 0 });
   const [isHovering, setIsHovering] = useState(false);
-  const [enabled, setEnabled] = useState(true);
+  const [enabled] = useState(() => !("ontouchstart" in window || navigator.maxTouchPoints > 0));
 
   useEffect(() => {
-    const isTouchDevice =
-      "ontouchstart" in window || navigator.maxTouchPoints > 0;
-
-    if (isTouchDevice) {
-      setEnabled(false);
-      return;
-    }
-
     const updateMousePosition = (e) => {
       setMousePosition({ x: e.clientX, y: e.clientY });
     };
