@@ -46,7 +46,7 @@ My project work includes healthcare applications and workflow-driven products. I
 - Postman
 - VS Code
 
-## Run locally
+## Analytics (optional)\n\nThe site supports privacy-friendly Plausible Analytics without cookies. To enable it, create a site in your Plausible account for `bensons-portfolio.netlify.app` and set the `VITE_PLAUSIBLE_DOMAIN` environment variable in Netlify to that exact hostname. The analytics script is not loaded when the variable is unset. No analytics account ID or tracking configuration is committed to this repository.\n\n## Quality checks\n\nGitHub Actions runs ESLint and a production Vite build for pushes and pull requests targeting `main`. Run the same checks locally with `npm run lint` and `npm run build`.\n\n## Run locally
 
 ```bash
 git clone https://github.com/Benson-Mwanake/My-portfolio.git
