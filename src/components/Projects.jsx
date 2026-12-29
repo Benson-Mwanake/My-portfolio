@@ -122,7 +122,7 @@ const Projects = () => {
 
   return (
     <section className="relative py-32 overflow-hidden" id="projects">
-      <div className="max-w-5xl mx-auto px-6 mb-20">
+      <div className="max-w-7xl mx-auto px-6 mb-20">
         <h2 className="text-6xl md:text-8xl font-black tracking-tight">
           Selected Work
         </h2>
