@@ -134,8 +134,8 @@ const Skills = () => {
         </motion.p>
       </div>
 
-      {/* Keep the skill groups centred and constrained independently of the heading. */}
-      <div className="max-w-5xl mx-auto px-6">
+      {/* Align skill groups with the section heading. */}
+      <div className="max-w-7xl mx-auto px-6">
         <div className="grid grid-cols-1 md:grid-cols-2 gap-x-16 gap-y-12">
           {skillCategories.map((cat, i) => (
             <motion.div
