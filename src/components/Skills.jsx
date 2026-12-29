@@ -110,9 +110,10 @@ const Skills = () => {
   return (
     <section
       id="skills"
-      className="min-h-screen py-32 px-6 relative bg-background text-foreground"
+      className="min-h-screen py-32 relative bg-background text-foreground"
     >
-      <div className="max-w-5xl mx-auto">
+      {/* Match the heading alignment used by Selected Work. */}
+      <div className="px-6 mb-16">
         <motion.h2
           className="text-6xl md:text-8xl font-display font-black tracking-tight"
           initial={{ opacity: 0, y: 40 }}
@@ -124,7 +125,7 @@ const Skills = () => {
         </motion.h2>
 
         <motion.p
-          className="text-muted-foreground max-w-xl mt-5 mb-16 text-base md:text-lg"
+          className="text-muted-foreground max-w-xl mt-5 text-base md:text-lg"
           initial={{ opacity: 0 }}
           whileInView={{ opacity: 1 }}
           viewport={{ once: true }}
@@ -132,7 +133,10 @@ const Skills = () => {
         >
           A practical toolkit built through projects and hands-on development.
         </motion.p>
+      </div>
 
+      {/* Keep the skill groups centred and constrained independently of the heading. */}
+      <div className="max-w-5xl mx-auto px-6">
         <div className="grid grid-cols-1 md:grid-cols-2 gap-x-16 gap-y-12">
           {skillCategories.map((cat, i) => (
             <motion.div
