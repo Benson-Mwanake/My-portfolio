@@ -135,7 +135,7 @@ const Projects = () => {
       <div
         ref={scrollRef}
         onScroll={handleScroll}
-        className="flex items-center gap-10 overflow-x-auto scroll-smooth no-scrollbar px-[14vw]"
+        className="max-w-7xl mx-auto px-6 flex items-center gap-10 overflow-x-auto scroll-smooth no-scrollbar"
       >
         {projects.map((project, index) => {
           const isActive = currentIndex === index;
