@@ -1,52 +1,37 @@
 import { motion } from "framer-motion";
-import { useRef } from "react";
 import { Code2, Layers, Zap, TestTube } from "lucide-react";
 
 const approaches = [
   {
     icon: Code2,
-    title: "Component-Driven",
+    title: "Frontend Engineering",
     description:
-      "I build scalable, reusable component architectures in React with clean separation of concerns and maintainable code.",
-  },
-  {
-    icon: Zap,
-    title: "Performance-First",
-    description:
-      "I optimize rendering, improve responsiveness, and build interfaces that feel smooth across devices.",
+      "I build responsive React interfaces with reusable components, thoughtful interaction patterns, and maintainable UI structure.",
   },
   {
     icon: Layers,
-    title: "API Integration",
+    title: "Backend Development",
     description:
-      "REST API integration with loading states, error handling, and real-world frontend architecture.",
+      "I work with Node.js and NestJS to build REST APIs, organize application logic, and support role-aware product workflows.",
+  },
+  {
+    icon: Zap,
+    title: "Data & Integration",
+    description:
+      "I connect applications to APIs and relational databases, with attention to validation, loading states, error handling, and data consistency.",
   },
   {
     icon: TestTube,
-    title: "Quality & Testing",
+    title: "Quality & Reliability",
     description:
-      "Accessible interfaces, scalable systems, and testing-focused frontend development.",
+      "I use testing, debugging, and clear development workflows to make applications easier to maintain and more dependable.",
   },
 ];
 
-const milestones = [
-  { label: "Projects Built", value: "5+" },
-  { label: "Components Created", value: "50+" },
-  { label: "Frontend Hours", value: "1000+" },
-  { label: "Technologies Learned", value: "15+" },
-];
-
 const About = () => {
-  const containerRef = useRef(null);
-
   return (
-    <section
-      ref={containerRef}
-      id="about"
-      className="min-h-screen py-32 px-6 relative"
-    >
+    <section id="about" className="min-h-screen py-32 px-6 relative">
       <div className="max-w-7xl mx-auto">
-        {/* Heading */}
         <motion.h2
           className="text-6xl md:text-8xl font-display font-black mb-6 tracking-tight"
           initial={{ opacity: 0, y: 50 }}
@@ -54,25 +39,37 @@ const About = () => {
           viewport={{ once: true }}
           transition={{ duration: 0.8 }}
         >
-          How I Build
+          About Me
           <span className="text-primary"> ✦</span>
         </motion.h2>
 
-        {/* Intro */}
-        <motion.p
-          className="text-lg text-muted-foreground max-w-2xl mb-20 leading-relaxed"
+        <motion.div
+          className="max-w-3xl mb-20 space-y-5 text-lg text-muted-foreground leading-relaxed"
           initial={{ opacity: 0, y: 30 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
           transition={{ delay: 0.2, duration: 0.6 }}
         >
-          Frontend-focused software engineer building modern React applications
-          with strong UI systems, smooth interactions, API integrations, and
-          performance-focused architecture.
-        </motion.p>
+          <p>
+            I'm a software engineer focused on building useful digital products
+            and clear, reliable user experiences. My strongest focus is frontend
+            engineering with React, JavaScript, and TypeScript, and I also work
+            across backend services, APIs, and relational databases.
+          </p>
+          <p>
+            I enjoy taking a problem from its requirements through interface
+            design, implementation, integration, and testing. My project work
+            includes healthcare applications and workflow-driven products, where
+            usability, access control, and dependable data flows matter.
+          </p>
+          <p>
+            I'm continuing to deepen my engineering practice through hands-on
+            product development and my Diploma in Information Technology studies
+            at KCA University.
+          </p>
+        </motion.div>
 
-        {/* Cards */}
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-6 mb-24">
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
           {approaches.map((item, index) => (
             <motion.div
               key={item.title}
@@ -84,16 +81,12 @@ const About = () => {
               whileHover={{ y: -4 }}
             >
               <item.icon className="w-6 h-6 text-primary mb-4" />
-
               <h3 className="text-xl font-display font-bold mb-3">
                 {item.title}
               </h3>
-
               <p className="text-muted-foreground leading-relaxed text-sm">
                 {item.description}
               </p>
-
-              {/* Hover Line */}
               <motion.div
                 className="absolute bottom-0 left-0 h-0.5 bg-primary"
                 initial={{ width: "0%" }}
@@ -103,34 +96,6 @@ const About = () => {
             </motion.div>
           ))}
         </div>
-
-        {/* Milestones */}
-        <motion.div
-          className="flex flex-wrap gap-12 md:gap-20 justify-center py-12 border-y border-border"
-          initial={{ opacity: 0 }}
-          whileInView={{ opacity: 1 }}
-          viewport={{ once: true }}
-          transition={{ delay: 0.3 }}
-        >
-          {milestones.map((stat, index) => (
-            <motion.div
-              key={stat.label}
-              className="text-center"
-              initial={{ opacity: 0, scale: 0.8 }}
-              whileInView={{ opacity: 1, scale: 1 }}
-              viewport={{ once: true }}
-              transition={{ delay: index * 0.1 + 0.4 }}
-            >
-              <p className="text-4xl md:text-5xl font-display font-black text-primary mb-2">
-                {stat.value}
-              </p>
-
-              <p className="text-sm text-muted-foreground tracking-wide uppercase">
-                {stat.label}
-              </p>
-            </motion.div>
-          ))}
-        </motion.div>
       </div>
     </section>
   );
