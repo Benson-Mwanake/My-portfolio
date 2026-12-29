@@ -1,7 +1,10 @@
-const Analytics = () => {
-  const domain = import.meta.env.VITE_PLAUSIBLE_DOMAIN;
+import { useEffect } from "react";
 
-  if (import.meta.env.PROD && domain) {
+const Analytics = () => {
+  useEffect(() => {
+    const domain = import.meta.env.VITE_PLAUSIBLE_DOMAIN;
+    if (!import.meta.env.PROD || !domain) return undefined;
+
     const script = document.createElement("script");
     script.defer = true;
     script.dataset.domain = domain;
@@ -9,10 +12,8 @@ const Analytics = () => {
     script.dataset.portfolioAnalytics = "true";
     document.head.appendChild(script);
 
-    return () => {
-      script.remove();
-    };
-  }
+    return () => script.remove();
+  }, []);
 
   return null;
 };
