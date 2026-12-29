@@ -1,4 +1,5 @@
 import CustomCursor from "./components/CustomCursor";
+import Analytics from "./components/Analytics";
 import Navigation from "./components/Navigation";
 import Hero from "./components/Hero";
 import Projects from "./components/Projects";
@@ -17,6 +18,7 @@ function App() {
       >
         Skip to content
       </a>
+      <Analytics />
       <CustomCursor />
       <Navigation />
       <Hero />
