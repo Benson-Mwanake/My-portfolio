@@ -2,60 +2,53 @@ import { motion } from "framer-motion";
 
 const skillCategories = [
   {
-    title: "Languages & Web Foundations",
-    skills: [
-      "JavaScript (ES6+)",
-      "TypeScript",
-      "Python",
-      "SQL",
-      "HTML5",
-      "CSS3",
-      "Bash / Shell",
-    ],
-  },
-  {
-    title: "Frontend Development",
+    title: "Frontend Engineering",
     skills: [
       "React",
-      "Vite",
-      "TanStack Start",
+      "JavaScript (ES6+)",
+      "TypeScript",
+      "HTML5",
+      "CSS3",
       "Tailwind CSS",
-      "Responsive Web Design",
-      "React Context API",
+      "Vite",
       "Framer Motion",
-      "Component-Based Architecture",
-      "UI Implementation",
-      "Accessibility Fundamentals",
+      "Responsive Design",
+      "React Context API",
+      "Component Architecture",
+      "Accessibility",
     ],
   },
   {
-    title: "Backend & API Development",
+    title: "Backend & APIs",
     skills: [
       "Node.js",
       "NestJS",
+      "Python",
       "Flask",
       "REST API Development",
       "API Integration",
+      "Swagger / OpenAPI",
       "JWT Authentication",
       "JWKS Verification",
-      "Role-Based Access Control",
       "Zod Validation",
       "Multer / File Uploads",
-      "Swagger / OpenAPI",
+      "Role-Based Access Control",
     ],
   },
   {
-    title: "Databases & Data",
+    title: "Databases & Application Design",
     skills: [
       "PostgreSQL",
-      "Relational Database Design",
+      "SQL",
       "Drizzle ORM",
-      "SQL Queries",
+      "Relational Data Modelling",
       "Database Migrations",
       "Transactions",
-      "Row-Level Security (RLS)",
+      "Row-Level Security",
+      "Multi-Tenant Design",
       "Data Validation",
-      "CSV Data Import",
+      "CSV Imports",
+      "Audit Logging",
     ],
   },
   {
@@ -64,9 +57,9 @@ const skillCategories = [
       "Jest",
       "React Testing Library",
       "Playwright",
-      "End-to-End Testing",
       "API Testing",
       "Integration Testing",
+      "End-to-End Testing",
       "Browser Testing",
       "Debugging",
       "ESLint",
@@ -75,7 +68,7 @@ const skillCategories = [
     ],
   },
   {
-    title: "Developer Tools & Workflow",
+    title: "Tools & Development Workflow",
     skills: [
       "Git",
       "GitHub",
@@ -88,12 +81,13 @@ const skillCategories = [
       "Bun",
       "Chrome DevTools",
       "Linux Terminal",
+      "Bash / Shell",
       "curl",
       "psql",
     ],
   },
   {
-    title: "Platforms & Services",
+    title: "Platforms & Engineering Practices",
     skills: [
       "Supabase",
       "Supabase Auth",
@@ -104,21 +98,8 @@ const skillCategories = [
       "OpenAI API",
       "DNS Configuration",
       "Environment Configuration",
-    ],
-  },
-  {
-    title: "Engineering Practices",
-    skills: [
-      "Full-Stack Development",
-      "Frontend Engineering",
-      "Backend Engineering",
       "Software Architecture",
-      "Database Design",
-      "Authentication & Authorization",
-      "Multi-Tenant Application Design",
-      "Audit Logging",
       "API Security",
-      "Responsive UI Development",
       "Performance & Error Handling",
       "Technical Documentation",
     ],
@@ -131,65 +112,62 @@ const Skills = () => {
       id="skills"
       className="min-h-screen py-32 px-6 relative bg-background text-foreground"
     >
-      <div className="max-w-6xl mx-auto">
+      <div className="max-w-5xl mx-auto">
         <motion.h2
-          className="text-6xl md:text-8xl font-black tracking-tight"
+          className="text-6xl md:text-8xl font-display font-black tracking-tight"
           initial={{ opacity: 0, y: 40 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
           transition={{ duration: 0.8 }}
         >
-          Skills & Toolkit
+          Skills
         </motion.h2>
 
         <motion.p
-          className="text-muted-foreground max-w-2xl mt-6 mb-16 text-lg"
+          className="text-muted-foreground max-w-xl mt-5 mb-16 text-base md:text-lg"
           initial={{ opacity: 0 }}
           whileInView={{ opacity: 1 }}
           viewport={{ once: true }}
           transition={{ delay: 0.2 }}
         >
-          Languages, frameworks, tools, platforms, and engineering practices
-          I've used across my projects and development work. This is a broad
-          inventory, not a claim that I have equal depth in every technology.
+          A practical toolkit built through projects and hands-on development.
         </motion.p>
 
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-x-12 gap-y-14">
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-x-16 gap-y-12">
           {skillCategories.map((cat, i) => (
             <motion.div
               key={cat.title}
               initial={{ opacity: 0, y: 30 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
-              transition={{ delay: (i % 2) * 0.1 }}
-              className="group"
+              transition={{ delay: (i % 2) * 0.08, duration: 0.55 }}
+              className="min-w-0"
             >
-              <h3 className="text-xl font-display font-bold mb-6 text-primary tracking-wide">
+              <h3 className="text-lg font-display font-bold mb-5 text-primary tracking-wide">
                 {cat.title}
               </h3>
-              <div className="flex flex-wrap gap-3">
+              <div className="flex flex-wrap gap-2.5">
                 {cat.skills.map((skill, j) => (
                   <motion.span
                     key={skill}
-                    initial={{ opacity: 0, scale: 0.9 }}
+                    initial={{ opacity: 0, scale: 0.94 }}
                     whileInView={{ opacity: 1, scale: 1 }}
                     viewport={{ once: true }}
                     transition={{
-                      delay: (i % 2) * 0.08 + j * 0.015,
-                      duration: 0.35,
+                      delay: (i % 2) * 0.06 + j * 0.012,
+                      duration: 0.3,
                     }}
                     className="
-                      px-4 py-2
+                      px-3 py-1.5
                       bg-secondary/60
                       border border-border
-                      text-sm
+                      text-xs md:text-sm
                       rounded-full
                       text-muted-foreground
                       hover:text-foreground
                       hover:border-primary
                       hover:bg-primary/10
                       transition-all duration-300
-                      backdrop-blur-sm
                     "
                   >
                     {skill}
